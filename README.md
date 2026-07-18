@@ -73,6 +73,13 @@ StudentTaskManager/
    http://127.0.0.1:5000
    ```
 
+### One-click startup (Windows)
+If you are on Windows, you can also run the included helper script from the project root:
+```powershell
+run.bat
+```
+This will create the virtual environment if needed, install dependencies, and start the server.
+
 ## 🎯 How to Use
 
 ### Adding a Task
