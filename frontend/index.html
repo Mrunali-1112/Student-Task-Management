@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Study planner</p>
+          <h1>Student Task Manager</h1>
+          <p class="hero-text">
+            Plan your classes, assignments, and study goals in one place.
+          </p>
+        </div>
+        <div class="hero-card">
+          <h2>Quick overview</h2>
+          <div class="stats-grid">
+            <div>
+              <strong id="total-tasks">0</strong>
+              <span>Total</span>
+            </div>
+            <div>
+              <strong id="completed-tasks">0</strong>
+              <span>Done</span>
+            </div>
+            <div>
+              <strong id="pending-tasks">0</strong>
+              <span>Pending</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content-grid">
+        <section class="panel form-panel">
+          <h2>Add a task</h2>
+          <form id="task-form">
+            <label>
+              Task title
+              <input type="text" id="title" placeholder="e.g. Prepare calculus notes" required />
+            </label>
+
+            <label>
+              Subject
+              <input type="text" id="subject" placeholder="e.g. Mathematics, English, History" />
+            </label>
+
+            <label>
+              Description
+              <textarea id="description" rows="2" placeholder="Add details..."></textarea>
+            </label>
+
+            <label>
+              Notes
+              <textarea id="notes" rows="2" placeholder="Add reminders or notes..."></textarea>
+            </label>
+
+            <div class="form-row">
+              <label>
+                Due date
+                <input type="date" id="due-date" required />
+              </label>
+              <label>
+                Priority
+                <select id="priority">
+                  <option value="Low">Low</option>
+                  <option value="Medium" selected>Medium</option>
+                  <option value="High">High</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Status
+              <select id="status">
+                <option value="pending">Pending</option>
+                <option value="in_progress">In Progress</option>
+                <option value="completed">Completed</option>
+              </select>
+            </label>
+
+            <button type="submit" class="primary-btn">Add task</button>
+          </form>
+        </section>
+
+        <section class="panel list-panel">
+          <div class="list-header">
+            <h2>Your tasks</h2>
+            <div class="toolbar">
+              <input type="search" id="search" placeholder="Search tasks" />
+              <select id="filter">
+                <option value="all">All</option>
+                <option value="pending">Pending</option>
+                <option value="in_progress">In Progress</option>
+                <option value="completed">Completed</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="task-list" class="task-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
