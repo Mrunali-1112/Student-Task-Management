@@ -1,9 +1,42 @@
-# Python
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-.Python
+
+# Database
+*.sqlite3
+*.db
+database/tasks.db
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+
+# Project folders to ignore
+Student-Task-Management/
+
+# Build files
 build/
 develop-eggs/
 dist/
@@ -20,20 +53,6 @@ wheels/
 .installed.cfg
 *.egg
 MANIFEST
-
-# Virtual Environment
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-
-# IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
 
 # Database
 database/
